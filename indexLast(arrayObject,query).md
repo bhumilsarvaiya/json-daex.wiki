@@ -1,4 +1,4 @@
-### indexFirst(arrayObject, query)
+### indexLast(arrayObject, query)
 
 The function will return index of **last** object in array which satisfy the query passed.
 
