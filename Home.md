@@ -9,26 +9,26 @@ npm install json-daex
 
 [indexAll](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll(arrayObject,query))
 
-[indexFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[indexFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/indexFirst(arrayObject,query))
 
-[indexLast](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[indexLast](https://github.com/bhumilsarvaiya/json-daex/wiki/indexLast(arrayObject,query))
 
-[indexFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[indexFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexFirstN(arrayObject,query))
 
-[indexLastN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[indexLastN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexLastN(arrayObject,query))
 
-[getAll](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[getAll](https://github.com/bhumilsarvaiya/json-daex/wiki/getAll(arrayObject,query))
 
-[getFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[getFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/getFirst(arrayObject,query))
 
-[getLast](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[getLast](https://github.com/bhumilsarvaiya/json-daex/wiki/getLast(arrayObject,query))
 
-[getFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[getFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/getFirstN(arrayObject,query))
 
-[getLastN](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[getLastN](https://github.com/bhumilsarvaiya/json-daex/wiki/getLastN(arrayObject,query))
 
-[count](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[count](https://github.com/bhumilsarvaiya/json-daex/wiki/count(arrayObject,query))
 
-[inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/inArray(arrayObject,query))
 
-[inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/inObject(Object,query))
