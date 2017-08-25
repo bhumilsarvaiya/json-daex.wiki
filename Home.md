@@ -32,3 +32,5 @@ npm install json-daex
 [inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/inArray(arrayObject,query))
 
 [inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/inObject(Object,query))
+
+[except](https://github.com/bhumilsarvaiya/json-daex/wiki/except(arrayObject,query))
