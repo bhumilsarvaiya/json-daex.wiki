@@ -1,5 +1,3 @@
-### indexFirstN(arrayObject, query, n)
-
 The function will return array of index of **first n** objects in array which satisfy the query passed.
 
 If the number of objects in array satisfying the query is ***p*** which is less than ***n***, then it will return array of index of **first p** objects in array that satisfy the query
