@@ -7,7 +7,7 @@ npm install json-daex
 
 ## Methods
 
-[indexAll](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
+[indexAll](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll(arrayObject, query)
 
 [indexFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/indexAll)
 
