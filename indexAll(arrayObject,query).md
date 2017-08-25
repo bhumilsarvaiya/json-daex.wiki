@@ -1,5 +1,3 @@
-### indexAll(arrayObject, query)
-
 The function will return an array of index of all objects in array which satisfy the query passed.
 
 If no object satisfy the condition, blank array will be returned.
