@@ -1,5 +1,3 @@
-### indexFirst(arrayObject, query)
-
 The function will return index of **first** object in array which satisfy the query passed.
 
 If no object satisfy the condition, **null** will be returned.
