@@ -30,11 +30,7 @@ var obj = [
   }
 ]
 
-console.log(daex.indexAll(obj,{'type':'array'}))
-//get index of all objects with type: array
-// Output: [ 0, 2, 3 ]
-
-console.log(daex.indexAll(obj,{'type':'array','age':20}))
-//get index of all objects with type: array and age: 20
-// Output: [ 0 , 3 ]
+console.log(daex.count(obj,{'type':'array'}))
+//count objects with type: array
+// Output: 3
 ```
