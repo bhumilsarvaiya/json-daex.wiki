@@ -11,7 +11,7 @@ npm install json-daex
 
 [getAll](https://github.com/bhumilsarvaiya/json-daex/wiki/getAll(arrayObject,query)),  [getFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/getFirst(arrayObject,query)),  [getLast](https://github.com/bhumilsarvaiya/json-daex/wiki/getLast(arrayObject,query)),  [getFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/getFirstN(arrayObject,query)),  [getLastN](https://github.com/bhumilsarvaiya/json-daex/wiki/getLastN(arrayObject,query))
 
-[count](https://github.com/bhumilsarvaiya/json-daex/wiki/count(arrayObject,query)),  [inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/inArray(arrayObject,query)),  [inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/inObject(Object,query)),  [except](https://github.com/bhumilsarvaiya/json-daex/wiki/except(arrayObject,query)),  [renameFields](https://github.com/bhumilsarvaiya/json-daex/wiki/renameFields(arrayObject|object,query))
+[count](https://github.com/bhumilsarvaiya/json-daex/wiki/count(arrayObject,query)),  [inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/inArray(arrayObject,query)),  [inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/inObject(Object,query)),  [except](https://github.com/bhumilsarvaiya/json-daex/wiki/except(arrayObject,query)),  [renameFields](https://github.com/bhumilsarvaiya/json-daex/wiki/renameFields(arrayObject|object,newKeys,query))
 
 [updateAll](https://github.com/bhumilsarvaiya/json-daex/wiki/updateAll(arrayObject,newValues,query)), 
  [updateFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/updateFirst(arrayObject,newValues,query)), 
