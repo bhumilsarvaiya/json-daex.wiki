@@ -1,1 +1,0 @@
-**©bhumilsarvaiya, 2017**
