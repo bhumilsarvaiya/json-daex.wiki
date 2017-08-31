@@ -49,3 +49,14 @@ console.log(obj)
 //[ { name: 'pqr', type: 'string', age: 20 },
 //  { name: 'mno', type: 'number', age: 20 } ]
 ```
+
+```javascript
+//e.g. 3
+daex.removeAll(obj,{'type':'array','age':20})
+console.log(obj)
+
+//Output
+//[ { name: 'pqr', type: 'string', age: 20 },
+//  { name: 'xyz', type: 'array', age: 22 },
+//  { name: 'mno', type: 'number', age: 20 } ]
+```
