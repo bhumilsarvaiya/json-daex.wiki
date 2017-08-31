@@ -14,7 +14,7 @@ npm install json-daex
 [count](https://github.com/bhumilsarvaiya/json-daex/wiki/count(arrayObject,query)),  [inArray](https://github.com/bhumilsarvaiya/json-daex/wiki/inArray(arrayObject,query)),  [inObject](https://github.com/bhumilsarvaiya/json-daex/wiki/inObject(Object,query)),  [except](https://github.com/bhumilsarvaiya/json-daex/wiki/except(arrayObject,query)),  [renameFields](https://github.com/bhumilsarvaiya/json-daex/wiki/renameFields(arrayObject|object,newKeys,query))
 
 
-[update](https://github.com/bhumilsarvaiya/json-daex/wiki/update(object,newValues,query)), 
+[updateObject](https://github.com/bhumilsarvaiya/json-daex/wiki/updateObject(object,newValues,query)), 
  [updateAll](https://github.com/bhumilsarvaiya/json-daex/wiki/updateAll(arrayObject,newValues,query)), 
  [updateFirst](https://github.com/bhumilsarvaiya/json-daex/wiki/updateFirst(arrayObject,newValues,query)), 
  [updateFirstN](https://github.com/bhumilsarvaiya/json-daex/wiki/updateFirstN(arrayObject,newValues,n,query)), 
