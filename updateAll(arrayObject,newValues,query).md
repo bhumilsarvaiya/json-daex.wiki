@@ -30,6 +30,7 @@ var obj = [
   }
 ]
 ```
+
 ```javascript
 //e.g. 1
 daex.updateAll(obj,{'age':12})
